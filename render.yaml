@@ -1,0 +1,10 @@
+# render.yaml  — Render.com auto-deploy config
+services:
+  - type: web
+    name: form-collector-api
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 3000

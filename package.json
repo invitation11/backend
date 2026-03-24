@@ -1,0 +1,23 @@
+{
+  "name": "form-collector-api",
+  "version": "1.0.0",
+  "description": "A beginner-friendly backend API to collect HTML form submissions from any website.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["form", "api", "express", "cors"],
+  "author": "",
+  "license": "MIT"
+}
